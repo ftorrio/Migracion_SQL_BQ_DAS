@@ -1,0 +1,76 @@
+# Mapeo de funciones T-SQL a BigQuery SQL
+
+# Funciones de fecha
+date_functions:
+  GETDATE(): CURRENT_TIMESTAMP()
+  GETUTCDATE(): CURRENT_TIMESTAMP()
+  DATEADD(day, n, date): DATE_ADD(date, INTERVAL n DAY)
+  DATEADD(month, n, date): DATE_ADD(date, INTERVAL n MONTH)
+  DATEADD(year, n, date): DATE_ADD(date, INTERVAL n YEAR)
+  DATEDIFF(day, date1, date2): DATE_DIFF(date2, date1, DAY)
+  DATEDIFF(month, date1, date2): DATE_DIFF(date2, date1, MONTH)
+  YEAR(date): EXTRACT(YEAR FROM date)
+  MONTH(date): EXTRACT(MONTH FROM date)
+  DAY(date): EXTRACT(DAY FROM date)
+  EOMONTH(date): LAST_DAY(date)
+  DATEPART(part, date): EXTRACT(part FROM date)
+  CONVERT(DATE, value): CAST(value AS DATE)
+  CAST(value AS DATE): CAST(value AS DATE)
+
+# Funciones de string
+string_functions:
+  LEN(str): LENGTH(str)
+  SUBSTRING(str, start, length): SUBSTR(str, start, length)
+  CHARINDEX(find, str): STRPOS(str, find)
+  CONCAT(str1, str2, ...): CONCAT(str1, str2, ...)
+  LTRIM(str): LTRIM(str)
+  RTRIM(str): RTRIM(str)
+  UPPER(str): UPPER(str)
+  LOWER(str): LOWER(str)
+  REPLACE(str, find, replace): REPLACE(str, find, replace)
+  LEFT(str, n): LEFT(str, n)
+  RIGHT(str, n): RIGHT(str, n)
+
+# Funciones de conversión
+conversion_functions:
+  ISNULL(value, default): IFNULL(value, default)
+  COALESCE(val1, val2, ...): COALESCE(val1, val2, ...)
+  CAST(value AS type): CAST(value AS type)
+  CONVERT(type, value): CAST(value AS type)
+
+# Funciones matemáticas
+math_functions:
+  ABS(n): ABS(n)
+  ROUND(n, decimals): ROUND(n, decimals)
+  CEILING(n): CEIL(n)
+  FLOOR(n): FLOOR(n)
+  POWER(base, exp): POW(base, exp)
+
+# Funciones agregadas
+aggregate_functions:
+  SUM(col): SUM(col)
+  AVG(col): AVG(col)
+  COUNT(col): COUNT(col)
+  MIN(col): MIN(col)
+  MAX(col): MAX(col)
+  COUNT_BIG(col): COUNT(col)
+
+# Funciones de ventana
+window_functions:
+  ROW_NUMBER(): ROW_NUMBER()
+  RANK(): RANK()
+  DENSE_RANK(): DENSE_RANK()
+  NTILE(n): NTILE(n)
+
+# Notas de conversión importantes
+notes:
+  - "BigQuery no soporta variables de tabla (@table). Usar CTEs o tablas temporales"
+  - "BigQuery no tiene WHILE loops. Usar técnicas declarativas o LOOP en procedures"
+  - "OUTPUT en INSERT/UPDATE/DELETE no existe. Usar RETURNING en DML statements"
+  - "@@ROWCOUNT se puede emular con @@row_count en scripts"
+  - "NEWID() se convierte a GENERATE_UUID()"
+  - "TOP N se convierte a LIMIT N"
+  - "BEGIN TRANSACTION no existe en BigQuery stored procedures"
+
+
+

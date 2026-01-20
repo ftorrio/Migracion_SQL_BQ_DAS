@@ -1,0 +1,19 @@
+# Dependencias para el proyecto de migración SQL Server a BigQuery
+
+# SQL Server Connection
+pyodbc>=5.0.0
+
+# BigQuery
+google-cloud-bigquery>=3.0.0
+google-cloud-bigquery-storage>=2.0.0
+db-dtypes>=1.0.0
+
+# Utilities
+python-dotenv>=1.0.0
+pandas>=2.0.0
+sqlparse>=0.4.0
+pyyaml>=6.0
+
+# Para análisis y conversión
+sqlglot>=19.0.0
+

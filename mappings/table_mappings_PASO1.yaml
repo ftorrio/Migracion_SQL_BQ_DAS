@@ -1,0 +1,47 @@
+# Mapeo de tablas para Ingetek_SimuladorFechasPago_FacturaEmbarque_SP_Paso1
+# Actualiza el lado derecho con los nombres reales de BigQuery
+
+mappings:
+  # dbo - Artículos y Catálogos
+  'dbo.artCatARticulovW': 'deasol-prj-sandbox.sandbox.???'
+  'dbo.artcatunidadVw': 'deasol-prj-sandbox.sandbox.???'
+  'dbo.Ingetek_SimuladorFechasPago_TabularArticulo': 'deasol-prj-sandbox.sandbox.???'
+  'dbo.TiCatUbicacion': 'deasol-prj-sandbox.sandbox.???'
+  'dbo.VtaCatClienteUnicoCuVw': 'deasol-prj-sandbox.sandbox.???'
+  'dbo.VtaCatConsignadoVw': 'deasol-prj-sandbox.sandbox.???'
+  'dbo.VtaCatFormaPagoVw': 'deasol-prj-sandbox.sandbox.???'
+  
+  # FESCH - Facturación Electrónica
+  'FESCH.conn_encabezado': 'deasol-prj-sandbox.sandbox.???'
+  'fesch.conn_cancelados': 'deasol-prj-sandbox.sandbox.???'
+  
+  # OpeSch - Operaciones
+  'OpeSch.OpeTraPlanCargaRemisionEstimacion': 'deasol-prj-sandbox.sandbox.???'
+  'OpeSch.OpeTraRelFacturaRemisionEstimacionDet': 'deasol-prj-sandbox.sandbox.???'
+  'OpeSch.opetramoventsal': 'deasol-prj-sandbox.sandbox.???'
+  'OpeSch.opetramoventsaldet': 'deasol-prj-sandbox.sandbox.???'
+  'Opesch.OpeRelPlanCargaViajeVirtual': 'deasol-prj-sandbox.sandbox.???'
+  'Opesch.OpeTraViaje': 'deasol-prj-sandbox.sandbox.???'
+  'opesch.OpeTraInfoViajeEstimacion': 'deasol-prj-sandbox.sandbox.???'
+  
+  # VtaSch - Ventas
+  'VtaSch.VtaCatClienteCuentaVw': 'deasol-prj-sandbox.sandbox.???'
+  'VtaSch.VtaRelFabricacionProyectoVw': 'deasol-prj-sandbox.sandbox.???'
+  'VtaSch.VtaTraPodArchivo': 'deasol-prj-sandbox.sandbox.???'
+  'VtaSch.VtaTraProformaDet': 'deasol-prj-sandbox.sandbox.???'
+  'VtaSch.vtaTraFacturaDetVw': 'deasol-prj-sandbox.sandbox.???'
+  'vtasch.vtaCatProyectoVw': 'deasol-prj-sandbox.sandbox.???'
+  'vtasch.vtaTraFabricacion': 'deasol-prj-sandbox.sandbox.???'
+  'vtasch.vtaTraFabricacionDet': 'deasol-prj-sandbox.sandbox.???'
+  'vtasch.vtaTraFacturaVw': 'deasol-prj-sandbox.sandbox.???'
+  'vtasch.vtatraproforma': 'deasol-prj-sandbox.sandbox.???'
+  
+  # Tablas Ingetek (sin schema)
+  'Ingetek_SimuladorFechasPago_Fabricaciones_tbl': 'deasol-prj-sandbox.sandbox.???'
+  'Ingetek_SimuladorFechasPago_FacturaEmbarque_Articulo_tbl': 'deasol-prj-sandbox.sandbox.???'
+  'Ingetek_SimuladorFechasPago_FacturaEmbarque_tbl': 'deasol-prj-sandbox.sandbox.???'
+  'Ingetek_SimuladorFechasPago_RemisionEstimacion_SIN_Articulo_tbl': 'deasol-prj-sandbox.sandbox.???'
+  'Ingetek_SimuladorFechasPago_RemisionEstimacion_tbl': 'deasol-prj-sandbox.sandbox.???'
+  'Ingetek_SimuladorFechasPago_TabularPago': 'deasol-prj-sandbox.sandbox.???'
+
+

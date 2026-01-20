@@ -1,0 +1,35 @@
+﻿SQL,Big Query
+VtaSch.VtaCatClienteCuentaVw,`dfor-prj-prod.dlabsbd01_kraken_abt.dbo_VtaCatClienteCuenta`
+Opesch.OpeTraViaje,`dfor-prj-prod.dlabsbd01_kraken_abt.OpeSch_OpeTraViaje`
+OpeSch.OpeTraRelFacturaRemisionEstimacionDet,`dfor-prj-prod.dlabsbd01_kraken_abt.OpeSch_OpeTraRelFacturaRemisionEstimacionDet` 
+OpeSch.OpeTraPlanCargaRemisionEstimacion,`dfor-prj-prod.dlabsbd01_kraken_abt.OpeSch_OpeTraPlanCargaRemisionEstimacion`
+OpeSch.OpeTraPlanCargaRemisionEstimacion,`dfor-prj-prod.dlabsbd01_kraken_abt.OpeSch_OpeTraPlanCargaRemisionEstimacion`
+OpeSch.opetramoventsaldet,`dfor-prj-prod.dlabsbd01_kraken_abt.OpeSch_OPETraMovEntSalDet`
+OpeSch.opeTraMovEntsal,`dfor-prj-prod.dlabsbd01_kraken_abt.OpeSch_OpeTraMovEntSal`
+opesch.OpeTraInfoViajeEstimacion,`dfor-prj-prod.dlabsbd01_kraken_abt.OpeSch_OpeTraInfoViajeEstimacion`
+Opesch.OpeRelPlanCargaViajeVirtual,`dfor-prj-prod.dlabsbd01_kraken_abt.OpeSch_OpeRelPlanCargaViajeVirtual`
+FESCH.conn_encabezado,`dfor-prj-prod.dlabsbd01_kraken_abt.FESCH_conn_encabezado`
+fesch.conn_cancelados,`dfor-prj-prod.dlabsbd01_kraken_abt.FESCH_conn_cancelados`
+dbo.VtaCatFormaPagoVw,`dfor-prj-prod.deadwh_dwhfinanzas_abt.dbo_DwhVtaCatFormaPago`
+dbo.VtaCatConsignadoVw,`dfor-prj-prod.dlabsbd01_kraken_abt.dbo_VtaCatConsignado`
+dbo.VtaCatClienteUnicoCuVw,`dfor-prj-prod.dlabsbd01_kraken_abt.dbo_VtaCatClienteUnico`
+dbo.TiCatUbicacion,`dfor-prj-prod.dlabsbd01_kraken_abt.dbo_TiCatUbicacion`
+dbo.artcatunidadVw,`dfor-prj-prod.dlabsbd01_kraken_abt.dbo_ArtCatUnidad`
+dbo.artCatARticulovW,`dfor-prj-prod.dlabsbd01_kraken_abt.dbo_ArtCatArticulo`
+VtaSch.VtaRelFabricacionProyectoVw,construir la vista
+VtaSch.VtaTraPodArchivo,`dfor-prj-prod.dlabsbd01_kraken_abt.VtaSch_VtaTraPodArchivo`
+VtaSch.VtaTraProformaDet,`dfor-prj-prod.dlabsbd01_kraken_abt.VtaSch_VtaTraProformaDet`
+VtaSch.vtaTraFacturaDetVw,`dfor-prj-prod.dlabsbd01_kraken_abt.VtaSch_VtaCTraFacturaDet`
+vtasch.vtaCatProyectoVw,`dfor-prj-prod.dlabsbd01_kraken_abt.VtaSch_VtaTraControlProyecto`
+vtasch.vtaTraFabricacion,`dfor-prj-prod.dlabsbd01_kraken_abt.VtaSch_VtaTraFabricacion`
+vtasch.vtaTraFabricaciondet,`dfor-prj-prod.dlabsbd01_kraken_abt.VtaSch_VtaTraFabricacionDet`
+Vtasch.vtaTraFacturaVw,`dfor-prj-prod.dlabsbd01_kraken_abt.VtaSch_VtaCTraFactura`
+vtasch.vtatraproforma,`dfor-prj-prod.dlabsbd01_kraken_abt.VtaSch_vtaTraProforma`
+dbo.Ingetek_SimuladorFechasPago_TabularArticulo,`deasol-prj-sandbox.sandbox.Ingetek_SimuladorFechasPago_TabularArticulo`
+Ingetek_SimuladorFechasPago_TabularArticulo,`deasol-prj-sandbox.sandbox.Ingetek_SimuladorFechasPago_TabularArticulo`
+Ingetek_SimuladorFechasPago_Fabricaciones_tbl,`deasol-prj-sandbox.sandbox.Ingetek_SimuladorFechasPago_Fabricaciones_tbl`
+Ingetek_SimuladorFechasPago_FacturaEmbarque_Articulo_tbl,`deasol-prj-sandbox.sandbox.Ingetek_SimuladorFechasPago_FacturaEmbarque_Articulo_tbl`
+Ingetek_SimuladorFechasPago_FacturaEmbarque_tbl,`deasol-prj-sandbox.sandbox.Ingetek_SimuladorFechasPago_FacturaEmbarque_tbl`
+Ingetek_SimuladorFechasPago_RemisionEstimacion_SIN_Articulo_tbl,`deasol-prj-sandbox.sandbox.Ingetek_SimuladorFechasPago_RemisionEstimacion_SIN_Articulo_tbl`
+Ingetek_SimuladorFechasPago_RemisionEstimacion_tbl,`deasol-prj-sandbox.sandbox.Ingetek_SimuladorFechasPago_RemisionEstimacion_tbl`
+Ingetek_SimuladorFechasPago_TabularPago,`deasol-prj-sandbox.sandbox.Ingetek_SimuladorFechasPago_TabularPago`

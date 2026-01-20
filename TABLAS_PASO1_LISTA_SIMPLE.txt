@@ -1,0 +1,105 @@
+TABLAS USADAS EN: Ingetek_SimuladorFechasPago_FacturaEmbarque_SP_Paso1
+======================================================================
+
+Total: 43 tablas únicas
+
+INSTRUCCIONES:
+--------------
+Para cada tabla SQL Server, escribe el nombre equivalente en BigQuery
+Formato sugerido: deasol-prj-sandbox.sandbox.[nombre_tabla]
+
+
+LISTADO DE TABLAS (por schema):
+======================================================================
+
+--- OpeSch/Opesch (Operaciones) ---
+OpeSch.OpeTraPlanCargaRemisionEstimacion
+OpeSch.OpeTraRelFacturaRemisionEstimacionDet
+OpeSch.opeTraMovEntsal
+OpeSch.opetramoventsal
+OpeSch.opetramoventsaldet
+Opesch.OpeRelPlanCargaViajeVirtual
+Opesch.OpeTraViaje
+opesch.OpeTraInfoViajeEstimacion
+
+--- VtaSch/vtasch/Vtasch (Ventas) ---
+VtaSch.VtaCatClienteCuentaVw
+VtaSch.VtaRelFabricacionProyectoVw
+VtaSch.VtaTraPodArchivo
+VtaSch.VtaTraProformaDet
+VtaSch.vtaTraFacturaDetVw
+Vtasch.VtaTraFabricacion
+vtasch.VtaCatClienteCuentaVw
+vtasch.VtaTraFabricacionDet
+vtasch.vtaCatProyectoVw
+vtasch.vtaTraFabricacion
+vtasch.vtaTraFabricacionDet
+vtasch.vtaTraFacturaDetVw
+vtasch.vtaTraFacturaVw
+vtasch.vtatrafacturaDetVw
+vtasch.vtatrafacturaVw
+vtasch.vtatraproforma
+
+--- dbo (Catálogos) ---
+dbo.ArtCatArticuloVw
+dbo.artCatARticulovW
+dbo.artcatarticuloVw
+dbo.artcatunidadVw
+dbo.Ingetek_SimuladorFechasPago_TabularArticulo
+dbo.TiCatUbicacion
+dbo.tiCatUbicacion
+dbo.ticatUbicacion
+dbo.VtaCatClienteUnicoCuVw
+dbo.VtaCatConsignadoVw
+dbo.VtaCatFormaPagoVw
+
+--- FESCH/fesch (Facturación Electrónica) ---
+FESCH.conn_encabezado
+fesch.conn_cancelados
+
+--- Tablas Ingetek (sin schema) ---
+Ingetek_SimuladorFechasPago_FacturaEmbarque_tbl
+Ingetek_SimuladorFechasPago_FacturaEmbarque_Articulo_tbl
+Ingetek_SimuladorFechasPago_RemisionEstimacion_tbl
+Ingetek_SimuladorFechasPago_RemisionEstimacion_SIN_Articulo_tbl
+Ingetek_SimuladorFechasPago_Fabricaciones_tbl
+Ingetek_SimuladorFechasPago_TabularPago
+
+======================================================================
+
+NOTAS IMPORTANTES:
+------------------
+1. Algunas tablas aparecen con diferentes capitalizaciones 
+   (ej: vtaTraFacturaVw vs vtatrafacturaVw)
+   - ¿Son la misma tabla? Dame el nombre correcto de BigQuery.
+
+2. Los schemas tienen variaciones de mayúsculas/minúsculas
+   (VtaSch vs vtasch vs Vtasch)
+   - Probablemente son el mismo schema.
+
+3. Tablas sin schema (Ingetek_SimuladorFechasPago_*)
+   - Estas son las tablas destino del procedimiento.
+   - ¿Ya existen en BigQuery o las debo crear?
+
+======================================================================
+
+FORMATO DE RESPUESTA SUGERIDO:
+------------------------------
+Puedes responder de cualquiera de estas formas:
+
+Forma 1 (Simple):
+vtasch.vtaTraFacturaVw = VtaTraFactura
+dbo.ArtCatArticuloVw = ArtCatArticulo
+
+Forma 2 (Completa):
+vtasch.vtaTraFacturaVw = deasol-prj-sandbox.sandbox.VtaTraFactura
+dbo.ArtCatArticuloVw = deasol-prj-sandbox.sandbox.ArtCatArticulo
+
+Forma 3 (Archivo Excel/CSV):
+SQL_Server,BigQuery
+vtasch.vtaTraFacturaVw,deasol-prj-sandbox.sandbox.VtaTraFactura
+...
+
+======================================================================
+
+

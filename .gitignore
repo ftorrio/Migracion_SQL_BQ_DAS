@@ -1,0 +1,18 @@
+# Git ignore for SQL Migration Project
+
+# Backups and archives
+backups/
+RESPALDOS/
+*.zip
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IDEs
+.cursor/
+.vscode/
+
+# Logs
+*.log
